@@ -1,0 +1,26 @@
+{
+  "product": [
+    {
+      "pname": "Laptop",
+      "price": 40000,
+      "color": "Greay",
+      "brand": "HP",
+      "id": "q3md7dUSXQo"
+    },
+    {
+      "pname": "Watch",
+      "price": "4500",
+      "color": "black",
+      "brand": "beat xp",
+      "id": "jit8BvdD0d4"
+    },
+    {
+      "pname": "TV",
+      "price": "20000",
+      "color": "white",
+      "brand": "samsung",
+      "id": "QucLlyVKcXU"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
